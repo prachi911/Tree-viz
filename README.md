@@ -19,7 +19,7 @@ Open the local URL Vite prints out and paste some JSON in the left panel. You ca
 - Vite (fast dev, quick builds)
 - TailwindCSS for styling
 - shadcn/ui bits for buttons/inputs
-- @xyflow/react for the tree canvas
+- reactflow for the tree canvas
 
 ## Dev tips
 
